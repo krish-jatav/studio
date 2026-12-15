@@ -41,6 +41,7 @@ export default function WhyUs() {
             </div>
           </div>
         </Reveal>
+        {/* Home */}
       </div>
     </section>
   );
